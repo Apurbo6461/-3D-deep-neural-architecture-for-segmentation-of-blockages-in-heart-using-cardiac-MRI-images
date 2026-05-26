@@ -1,0 +1,23 @@
+=========================================================================
+             CLINICAL CARDIAC MRI BLOCKAGE BURDEN REPORT                 
+=========================================================================
+Generated on: 2026-05-25 01:46:41
+Total Test Cases Analyzed: 15
+
+Case ID      | Type         | Clinical EF (%) | LV Vol (cc) | Myo Vol (cc) | Blockage (cc) | Burden (%) | Severity
+--------------------------------------------------------------------------------------------------------------
+Case_N012    | Normal       | 60.0            | 42.98       | 71.37        | 0.00          | 0.0        | Normal  
+Case_N023    | Normal       | 44.0            | 35.87       | 53.59        | 0.00          | 0.0        | Normal  
+Case_N024    | Normal       | 35.0            | 42.50       | 54.52        | 0.00          | 0.0        | Normal  
+Case_N054    | Normal       | 65.0            | 55.73       | 83.14        | 0.00          | 0.0        | Normal  
+Case_N089    | Normal       | 35.0            | 39.80       | 72.52        | 0.00          | 0.0        | Normal  
+Case_P007    | Pathological | 45.0            | 53.80       | 62.93        | 6.91          | 11.0       | Moderate
+Case_P008    | Pathological | 50.0            | 34.13       | 24.28        | 27.56         | 113.5      | High    
+Case_P021    | Pathological | 60.0            | 42.77       | 58.81        | 3.96          | 6.7        | Low     
+Case_P035    | Pathological | 60.0            | 34.13       | 36.63        | 12.91         | 35.3       | High    
+Case_P038    | Pathological | 56.0            | 25.96       | 43.40        | 1.19          | 2.7        | Low     
+Case_P061    | Pathological | 42.0            | 64.35       | 50.87        | 28.06         | 55.2       | High    
+Case_P072    | Pathological | 60.0            | 42.28       | 35.64        | 20.56         | 57.7       | High    
+Case_P078    | Pathological | 30.0            | 35.87       | 33.03        | 24.25         | 73.4       | High    
+Case_P087    | Pathological | 47.0            | 21.67       | 33.07        | 10.33         | 31.2       | High    
+Case_P095    | Pathological | 52.0            | 39.02       | 49.07        | 2.38          | 4.9        | Low     
